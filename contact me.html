@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Me - Rendy</title>
+
+<!-- Font Modern -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<!-- Ikon FontAwesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+
+/* --- RESET & BODY --- */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* --- BACKGROUND ANIMATION --- */
+body::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(0, 247, 255, 0.1) 0%, transparent 60%);
+    animation: rotateBg 20s linear infinite;
+    z-index: -1;
+}
+
+@keyframes rotateBg {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* --- CARD --- */
+.card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(18px);
+    width: 90%;
+    max-width: 500px;
+    margin: 60px auto;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    animation: floatCard 6s ease-in-out infinite;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+@keyframes floatCard {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+/* --- TITLE & TYPING EFFECT --- */
+h1 {
+    color: #00f7ff;
+    text-align: center;
+    text-shadow: 0 0 15px #00f7ff;
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+}
+
+.typing-text {
+    display: inline-block;
+    overflow: hidden;
+    border-right: .15em solid #00f7ff;
+    white-space: nowrap;
+    margin: 0 auto;
+    letter-spacing: .15em;
+    animation: typing 3.5s steps(40, end), blink-caret .75s step-end infinite;
+}
+
+@keyframes typing {
+    from { width: 0 }
+    to { width: 100% }
+}
+
+@keyframes blink-caret {
+    from, to { border-color: transparent }
+    50% { border-color: #00f7ff; }
+}
+
+/* --- FORM --- */
+.form-group {
+    margin-bottom: 20px;
+    position: relative;
+}
+
+label {
+    font-weight: 600;
+    color: #ddd;
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    outline: none;
+    background: rgba(0, 0, 0, 0.3);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    transition: 0.3s;
+}
+
+/* Ikon di dalam input */
+.input-icon {
+    position: absolute;
+    right: 15px;
+    top: 42px;
+    color: #00f7ff;
+}
+
+input:focus, textarea:focus {
+    border-color: #00f7ff;
+    box-shadow: 0 0 15px rgba(0, 247, 255, 0.3);
+    background: rgba(0, 0, 0, 0.5);
+}
+
+/* --- BUTTON --- */
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(45deg, #00f7ff, #0072ff);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 10px #00f7ff;
+    position: relative;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+button:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 25px #00f7ff;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* --- NAVIGATION BUTTONS (Bottom) --- */
+.btn-container {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(45deg, #00f7ff, #0072ff);
+    padding: 12px 25px;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0, 114, 255, 0.4);
+    border: 1px solid rgba(255,255,255,0.2);
+    font-size: 0.9rem;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 247, 255, 0.6);
+    background: linear-gradient(45deg, #0072ff, #00f7ff);
+}
+
+/* --- FOOTER --- */
+footer {
+    text-align: center;
+    margin-top: 20px;
+    color: #ccc;
+    font-size: 0.9rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 15px;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.2);
+    margin: 20px 0;
+}
+
+/* --- NOTIFIKASI POPUP --- */
+#notification {
+    visibility: hidden;
+    min-width: 250px;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    border-radius: 5px;
+    padding: 16px;
+    position: fixed;
+    z-index: 1;
+    left: 50%;
+    bottom: 30px;
+    transform: translateX(-50%);
+    border: 1px solid #00f7ff;
+    box-shadow: 0 0 20px rgba(0, 247, 255, 0.4);
+}
+
+#notification.show {
+    visibility: visible;
+    animation: fadein 0.5s, fadeout 0.5s 2.5s;
+}
+
+@keyframes fadein {
+    from {bottom: 0; opacity: 0;}
+    to {bottom: 30px; opacity: 1;}
+}
+
+@keyframes fadeout {
+    from {bottom: 30px; opacity: 1;}
+    to {bottom: 0; opacity: 0;}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+    <div>
+        <h1><span class="typing-text">Contact Me</span></h1>
+
+        <form id="contactForm">
+            <div class="form-group">
+                <label for="email"><i class="fas fa-envelope"></i> Email</label>
+                <input type="email" id="email" placeholder="Masukkan alamat email" required>
+                <i class="fas fa-envelope input-icon"></i>
+            </div>
+
+            <div class="form-group">
+                <label for="message"><i class="fas fa-comment-dots"></i> Pesan</label>
+                <textarea id="message" rows="6" placeholder="Tulis pesan anda..." required></textarea>
+                <i class="fas fa-comment-dots input-icon"></i>
+            </div>
+
+            <button type="submit">Kirim Pesan <i class="fas fa-paper-plane"></i></button>
+        </form>
+    </div>
+
+    <!-- Tombol Navigasi di Bawah (Sesuai Request) -->
+    <div class="btn-container">
+        <a href="project.html" class="btn">HOME</a>
+        <a href="ABOUT .html" class="btn">ABOUT ME</a>
+    </div>
+
+    <footer>
+        <hr>
+        <p>Copyright © 2026 Rendy

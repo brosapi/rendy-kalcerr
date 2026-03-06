@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Rendy</title>
+    
+    <!-- Font Modern -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- RESET & BODY --- */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* --- KONTEN UTAMA --- */
+        .container {
+            width: 90%;
+            max-width: 800px;
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #00f7ff;
+            font-size: 2.5rem;
+            text-shadow: 0 0 15px rgba(0, 247, 255, 0.5);
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #fff;
+            border-bottom: 2px solid #00f7ff;
+            display: inline-block;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            line-height: 1.8;
+            color: #e0e0e0;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+
+        /* --- VIDEO SECTION (Flexbox) --- */
+        .video-section {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 20px;
+            margin: 30px 0;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .video-wrapper {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+        }
+
+        video {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            border: 2px solid #00f7ff;
+        }
+
+        .video-desc {
+            flex: 1;
+            text-align: left;
+            min-width: 300px;
+        }
+
+        .video-desc h3 {
+            color: #00f7ff;
+            margin-top: 0;
+        }
+
+        /* --- TOMBOL NAVIGASI (Bawah) --- */
+        .btn-container {
+            margin-top: 40px;
+            margin-bottom: 50px;
+        }
+
+        .btn {
+            text-decoration: none;
+            color: white;
+            background: linear-gradient(45deg, #00f7ff, #0072ff);
+            padding: 12px 30px;
+            border-radius: 50px;
+            margin: 10px;
+            display: inline-block;
+            font-weight: 600;
+            transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(0, 114, 255, 0.4);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 247, 255, 0.6);
+            background: linear-gradient(45deg, #0072ff, #00f7ff);
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            margin-top: auto;
+            padding: 20px;
+            color: #888;
+            font-size: 0.9rem;
+            width: 100%;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <h1>About Me</h1>
+        <h2>Profil Saya</h2>
+
+        <p>
+            Halo, saya adalah siswa kelas 8 yang bersekolah di <strong>SMPN 4 Kepanjen</strong>.
+            Saat ini saya sedang mendalami dasar-dasar HTML dan web development.
+        </p>
+
+        <p>
+            Saya memang masih pemula dalam dunia web development, namun saya memiliki semangat belajar yang tinggi.
+            Saya tidak akan pernah berhenti belajar untuk menjadi lebih baik.
+        </p>
+
+        <p>
+            Target saya adalah menguasai <strong>HTML, CSS, dan Javascript</strong> untuk membuat website yang keren.
+        </p>
+
+        <!-- Bagian Video -->
+        <div class="video-section">
+            <div class="video-wrapper">
+                <!-- Ganti 'video saya.mp4' dengan nama file video kamu -->
+                <video controls>
+                    <source src="video saya.mp4" type="video/mp4">
+                    Browser kamu tidak mendukung tag video.
+                </video>
+            </div>
+            
+            <div class="video-desc">
+                <h3>Video Perkenalan</h3>
+                <p>
+                    Video ini berisi perkenalan diri saya dan deskripsi singkat tentang hobi serta cita-cita saya.
+                    Durasi video ini minimal 1 menit.
+                </p>
+            </div>
+        </div>
+
+        <!-- Tombol Navigasi di Bawah (Sesuai Request) -->
+        <div class="btn-container">
+            <p>Untuk lanjut ke tugas berikutnya, klik di bawah ini:</p>
+            <a href="project.html" class="btn">HOME</a>
+            <a href="CONTACT ME.html" class="btn">CONTACT ME</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Copyright &copy; 2026 Rendy Cahyo Syaputra</p>
+    </footer>
+
+</body>
+</html>

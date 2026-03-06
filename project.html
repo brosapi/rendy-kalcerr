@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Rendy</title>
+
+<!-- Mengambil Font Modern dari Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* --- RESET & BODY --- */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* --- CARD UTAMA (Glassmorphism) --- */
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    width: 90%;
+    max-width: 500px;
+    padding: 40px;
+    border-radius: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+    position: relative;
+    overflow: hidden;
+    animation: fadeIn 1.5s ease;
+}
+
+/* --- FOTO PROFIL --- */
+.img-container {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 20px;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #00f7ff;
+    box-shadow: 0 0 20px rgba(0, 247, 255, 0.6);
+    animation: float 4s ease-in-out infinite;
+}
+
+/* --- TYPOGRAPHY --- */
+h1 {
+    color: #00f7ff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+    text-shadow: 0 0 10px rgba(0, 247, 255, 0.5);
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin: 10px 0;
+    color: #fff;
+}
+
+p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #ddd;
+    margin-bottom: 20px;
+}
+
+/* --- TABEL RIWAYAT --- */
+h3 {
+    color: #00f7ff;
+    border-bottom: 1px solid rgba(0, 247, 255, 0.3);
+    padding-bottom: 5px;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 10px; /* Jarak antar baris */
+    margin-top: 15px;
+}
+
+tr {
+    background: rgba(255, 255, 255, 0.05);
+    transition: 0.3s;
+}
+
+tr:hover {
+    background: rgba(0, 247, 255, 0.1);
+    transform: scale(1.02);
+}
+
+td, th {
+    padding: 12px;
+    text-align: left;
+    border: none;
+}
+
+th {
+    color: #00f7ff;
+    font-weight: 600;
+    width: 30%;
+}
+
+td {
+    color: #fff;
+}
+
+/* --- TOMBOL --- */
+.btn {
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(90deg, #00f7ff, #0072ff);
+    padding: 12px 30px;
+    border-radius: 50px;
+    margin: 10px 5px;
+    display: inline-block;
+    font-weight: 600;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0, 114, 255, 0.4);
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 247, 255, 0.6);
+    background: linear-gradient(90deg, #0072ff, #00f7ff);
+}
+
+/* --- FOOTER --- */
+footer {
+    margin-top: 30px;
+    font-size: 12px;
+    color: #888;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.1);
+    margin: 20px 0;
+}
+
+/* --- ANIMASI --- */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="img-container">
+        <!-- Pastikan nama file foto sama -->
+        <img src="foto saya.jpg" alt="Foto Rendy">
+    </div>
+
+    <h1>Portfolio</h1>
+    <h2>Rendy Cahyo Syaputra</h2>
+    <p>Seorang Pelajar & Web Developer Pemula</p>
+
+    <hr>
+
+    <h3>Overview</h3>
+    <p>
+        Halo! Salam kenal. Saya adalah siswa kelas 8 yang sedang mendalami 
+        bahasa pemrograman dan web development. Tujuan saya adalah menciptakan 
+        website yang bermanfaat dan interaktif di masa depan.
+    </p>
+
+    <h3>Riwayat Sekolah</h3>
+    <table>
+        <tr>
+            <th>Jenjang</th>
+            <th>Sekolah</th>
+        </tr>
+        <tr>
+            <td>SD</td>
+            <td>SD Negeri 1 Kepanjen</td>
+        </tr>
+        <tr>
+            <td>SMP</td>
+            <td>SMP Negeri 4 Kepanjen</td>
+        </tr>
+        <tr>
+            <td>Alamat</td>
+            <td>Jl. Melati Mangunrejo</td>
+        </tr>
+    </table>
+
+    <br>
+    <p style="font-size: 0.8rem; color: #aaa;">Lihat detail lebih lanjut di bawah:</p>
+
+    <a href="ABOUT .html" class="btn">ABOUT ME</a>
+    <a href="CONTACT ME.html" class="btn">CONTACT ME</a>
+
+    <footer>
+        <p>Copyright © 2026 Rendy Cahyo Syaputra</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
